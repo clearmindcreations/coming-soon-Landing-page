@@ -1,0 +1,17 @@
+.time-box {
+  background: #fff;
+  padding: 15px 20px;
+  border-radius: 8px;
+  min-width: 80px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.time-box span {
+  font-size: 24px;
+  font-weight: bold;
+  display: block;
+}
+
+.time-box small {
+  color: #6c757d;
+}
